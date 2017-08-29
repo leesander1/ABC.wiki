@@ -4,6 +4,8 @@
 
 [Git Hooks Intro](https://www.atlassian.com/git/tutorials/git-hooks)
 
+[Git Hooks Sitepoint](https://www.sitepoint.com/introduction-git-hooks/)
+
 [Git Hooks Automation](https://www.digitalocean.com/community/tutorials/how-to-use-git-hooks-to-automate-development-and-deployment-tasks)
 
 [Git Hooks Customize](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks)
