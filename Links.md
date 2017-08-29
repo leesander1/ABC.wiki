@@ -2,6 +2,8 @@
 
 [Git Documentation](https://git-scm.com/book/en/v2)
 
+[Github Webhooks](https://developer.github.com/v3/repos/hooks/)
+
 [Git Hooks Intro](https://www.atlassian.com/git/tutorials/git-hooks)
 
 [Git Hooks Sitepoint](https://www.sitepoint.com/introduction-git-hooks/)
