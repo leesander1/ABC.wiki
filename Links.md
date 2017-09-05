@@ -8,6 +8,8 @@
 
 [How Bitcoin Works in 5 min](https://www.youtube.com/watch?v=l9jOJk30eQs)
 
+[How does the blockchain work](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae)
+
 [Git Hooks Sitepoint](https://www.sitepoint.com/introduction-git-hooks/)
 
 [Git Hooks Automation](https://www.digitalocean.com/community/tutorials/how-to-use-git-hooks-to-automate-development-and-deployment-tasks)
