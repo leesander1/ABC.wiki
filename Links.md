@@ -6,6 +6,8 @@
 
 [Git Hooks Intro](https://www.atlassian.com/git/tutorials/git-hooks)
 
+[How Bitcoin Works in 5 min](https://www.youtube.com/watch?v=l9jOJk30eQs)
+
 [Git Hooks Sitepoint](https://www.sitepoint.com/introduction-git-hooks/)
 
 [Git Hooks Automation](https://www.digitalocean.com/community/tutorials/how-to-use-git-hooks-to-automate-development-and-deployment-tasks)
