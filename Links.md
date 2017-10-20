@@ -1,3 +1,5 @@
+[Mastering Bitcoin Book](http://chimera.labs.oreilly.com/books/1234000001802)
+
 [Ethereum Documentation](http://ethdocs.org/en/latest/index.html)
 
 [Git Documentation](https://git-scm.com/book/en/v2)
